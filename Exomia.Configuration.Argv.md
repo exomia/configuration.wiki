@@ -14,15 +14,6 @@ public class Exomia.Configuration.Argv.ArgvConfigSource
 
 ```
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IConfig` | CreateConfig(`String` section, `String` comment) |  | 
-| `void` | OnReload() |  | 
-| `void` | OnSave() |  | 
-
-
 ## `ArgvParser`
 
 ArgvParser class
@@ -30,13 +21,6 @@ ArgvParser class
 public static class Exomia.Configuration.Argv.ArgvParser
 
 ```
-
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | ESCAPE_COMMENT |  | 
-
 
 Static Methods
 

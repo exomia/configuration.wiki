@@ -6,15 +6,6 @@ public abstract class Exomia.Configuration.ConfigBase
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | _comment | string | 
-| `IConfigSource` | _configSource | IConfigSource | 
-| `String` | _name | string | 
-
-
 Properties
 
 | Type | Name | Summary | 
@@ -24,7 +15,6 @@ Properties
 | `String` | Item |  | 
 | `IEnumerable<String>` | Keys |  | 
 | `String` | Name |  | 
-| `Dictionary<String, ValueCommentPair>` | VcPairs |  | 
 
 
 Events
@@ -40,11 +30,8 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Boolean` | Contains(`String` key) |  | 
-| `String` | ExpandValue(`String` value) | ExpandValue | 
 | `T` | Get(`String` key) |  | 
 | `T` | GetExpanded(`String` key) |  | 
-| `void` | OnKeyRemove(`IConfig` sender, `String` key, `String` value, `String` comment) | called than IConfig removes a key | 
-| `void` | OnKeySet(`IConfig` sender, `String` key, `String` value, `String` comment) | called than IConfig set a key | 
 | `Boolean` | Remove(`String` key) |  | 
 | `void` | Set(`String` key, `T` value, `String` comment = ) |  | 
 | `void` | SetExpanded(`String` key, `String` format, `String` comment, `String[]` keys) |  | 
@@ -63,13 +50,6 @@ public abstract class Exomia.Configuration.ConfigSourceBase
     : IConfigSource
 
 ```
-
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Dictionary<String, IConfig>` | _configs | Dictionary string, IConfig | 
-
 
 Properties
 
@@ -91,12 +71,9 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `IConfig` | Add(`String` section, `String` comment = ) |  | 
-| `IConfig` | CreateConfig(`String` section, `String` comment) | creates a new IConfig | 
 | `IConfig` | Get(`String` section) |  | 
 | `IEnumerable<IConfig>` | GetConfigs() |  | 
 | `void` | Merge(`IConfigSource` source) |  | 
-| `void` | OnReload() | called than IConfigSource reloaded | 
-| `void` | OnSave() | called than IConfigSource saved | 
 | `void` | Reload() |  | 
 | `void` | Save() |  | 
 | `Boolean` | TryGet(`String` section, `IConfig&` config) |  | 
