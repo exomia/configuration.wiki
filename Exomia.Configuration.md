@@ -106,7 +106,7 @@ Methods
 
 ## `IConfig`
 
-IConfig interface.
+Interface for configuration.
 ```csharp
 public interface Exomia.Configuration.IConfig
 
@@ -150,7 +150,7 @@ Methods
 
 ## `IConfigSource`
 
-IConfigSource interface.
+Interface for configuration source.
 ```csharp
 public interface Exomia.Configuration.IConfigSource
 
