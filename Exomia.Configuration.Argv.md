@@ -9,7 +9,7 @@ public class Exomia.Configuration.Argv.ArgvConfig
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Configuration.Argv.ArgvConfig](Exomia.Configuration.Argv#argvconfig) class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ArgvConfig(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Configuration.Argv#argvconfig">Exomia.Configuration.Argv.ArgvConfig</a> class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
 
 ___
 # <code>ArgvConfigSource</code>
@@ -23,7 +23,7 @@ public class Exomia.Configuration.Argv.ArgvConfigSource
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ArgvConfigSource()<br />
 
 ___
 ## Methods

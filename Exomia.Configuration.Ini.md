@@ -9,7 +9,7 @@ public class Exomia.Configuration.Ini.IniConfig
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Configuration.Ini.IniConfig](Exomia.Configuration.Ini#iniconfig) class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> IniConfig(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Configuration.Ini#iniconfig">Exomia.Configuration.Ini.IniConfig</a> class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
 
 ___
 ## Properties
@@ -34,7 +34,7 @@ public class Exomia.Configuration.Ini.IniConfigSource
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> IniConfigSource()<br />
 
 ___
 ## Properties

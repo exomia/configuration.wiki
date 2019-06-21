@@ -9,7 +9,7 @@ public abstract class Exomia.Configuration.ConfigBase
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>ConfigBase constructor.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) new comment.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> ConfigBase(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>ConfigBase constructor.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) new comment.</li></ul></p><hr /></details>
 
 ___
 ## Fields
@@ -65,7 +65,7 @@ public abstract class Exomia.Configuration.ConfigSourceBase
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ConfigSourceBase()<br />
 
 ___
 ## Fields
