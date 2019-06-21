@@ -1,4 +1,4 @@
-## `XmlConfig`
+# <code>XmlConfig</code>
 
 An XML configuration. This class cannot be inherited.
 ```csharp
@@ -7,29 +7,23 @@ public class Exomia.Configuration.Xml.XmlConfig
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | XmlConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Xml.XmlConfig](Exomia.Configuration.Xml#xmlconfig) class. | 
+<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Configuration.Xml.XmlConfig](Exomia.Configuration.Xml#xmlconfig) class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
 
+___
+## Properties
 
-Properties
+<details><summary><code>String[]</code> Infos</summary><h3>Summary:</h3><p>Gets or sets the infos.</p><hr /></details>
+<details><summary><code>Dictionary<String, String[]></code> KeyInfos</summary><h3>Summary:</h3><p>Gets the key infos.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String[]` | Infos | Gets or sets the infos. | 
-| `Dictionary<String, String[]>` | KeyInfos | Gets the key infos. | 
+___
+## Methods
 
+<details><summary><code>void</code> AddKeyInternal(<code>String</code> key, <code>String</code> value, <code>String</code> comment, <code>String[]</code> infos = null)</summary><h3>Summary:</h3><p>Adds a key internal.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>value</code> - The value.</li><li><code>comment</code> - The comment.</li><li><code>infos</code> - (Optional) The infos.</li></ul></p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | AddKeyInternal(`String` key, `String` value, `String` comment, `String[]` infos = null) | Adds a key internal. | 
-
-
-## `XmlConfigSource`
+___
+# <code>XmlConfigSource</code>
 
 An XML configuration source. This class cannot be inherited.
 ```csharp
@@ -38,30 +32,24 @@ public class Exomia.Configuration.Xml.XmlConfigSource
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | XmlConfigSource() |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
 
+___
+## Properties
 
-Properties
+<details><summary><code>String</code> SaveFileName</summary><h3>Summary:</h3><p>Gets or sets the filename of the save file.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | SaveFileName | Gets or sets the filename of the save file. | 
+___
+## Methods
 
+<details><summary><code>IConfig</code> CreateConfig(<code>String</code> section, <code>String</code> comment)</summary><h3>Summary:</h3><p>creates a new IConfig.</p><h3>Parameter:</h3><p><ul><li><code>section</code> - section.</li><li><code>comment</code> - comment.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnReload()</summary><h3>Summary:</h3><p>called than IConfigSource reloaded.</p><hr /></details>
+<details><summary><code>void</code> OnSave()</summary><h3>Summary:</h3><p>called than IConfigSource saved.</p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IConfig` | CreateConfig(`String` section, `String` comment) | creates a new IConfig. | 
-| `void` | OnReload() | called than IConfigSource reloaded. | 
-| `void` | OnSave() | called than IConfigSource saved. | 
-
-
-## `XmlParser`
+___
+# <code>XmlParser</code>
 
 An XML parser.
 ```csharp
@@ -69,14 +57,12 @@ public static class Exomia.Configuration.Xml.XmlParser
 
 ```
 
-Static Methods
+## Static Methods
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | Merge(`String` fileName, `XmlConfigSource` source) | merge a xml file with an existing XmlConfigSource. | 
-| `void` | Merge(`Stream` stream, `XmlConfigSource` source) | merge a xml file with an existing XmlConfigSource. | 
-| `XmlConfigSource` | Parse(`String` fileName) | parse a xml file to a XmlConfigSource. | 
-| `XmlConfigSource` | Parse(`Stream` stream, `String` fileName = ) | parse a xml file to a XmlConfigSource. | 
-| `XmlConfigSource` | Parse(`Stream` stream, `XmlConfigSource` source, `String` fileName = ) | parse a xml file to a XmlConfigSource. | 
+<details><summary><code>void</code> Merge(<code>String</code> fileName, <code>XmlConfigSource</code> source)</summary><h3>Summary:</h3><p>merge a xml file with an existing XmlConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>fileName</code> - fileName.</li><li><code>source</code> - source.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Merge(<code>Stream</code> stream, <code>XmlConfigSource</code> source)</summary><h3>Summary:</h3><p>merge a xml file stream with an existing XmlConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>source</code> - source.</li></ul></p><hr /></details>
+<details><summary><code>XmlConfigSource</code> Parse(<code>String</code> fileName)</summary><h3>Summary:</h3><p>parse a xml file to a XmlConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>fileName</code> - fileName.</li></ul></p><hr /></details>
+<details><summary><code>XmlConfigSource</code> Parse(<code>Stream</code> stream, <code>String</code> fileName = )</summary><h3>Summary:</h3><p>parse a xml file to a IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>fileName</code> - (Optional) fileName.</li></ul></p><hr /></details>
+<details><summary><code>XmlConfigSource</code> Parse(<code>Stream</code> stream, <code>XmlConfigSource</code> source, <code>String</code> fileName = )</summary><h3>Summary:</h3><p>parse a xml file to a IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>source</code> - source.</li><li><code>fileName</code> - (Optional) fileName.</li></ul></p><hr /></details>
 
-
+___

@@ -1,4 +1,4 @@
-## `ArgvConfig`
+# <code>ArgvConfig</code>
 
 An argv configuration. This class cannot be inherited.
 ```csharp
@@ -7,14 +7,12 @@ public class Exomia.Configuration.Argv.ArgvConfig
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ArgvConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Argv.ArgvConfig](Exomia.Configuration.Argv#argvconfig) class. | 
+<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Configuration.Argv.ArgvConfig](Exomia.Configuration.Argv#argvconfig) class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
 
-
-## `ArgvConfigSource`
+___
+# <code>ArgvConfigSource</code>
 
 An argv configuration source. This class cannot be inherited.
 ```csharp
@@ -23,23 +21,19 @@ public class Exomia.Configuration.Argv.ArgvConfigSource
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | ArgvConfigSource() |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
 
+___
+## Methods
 
-Methods
+<details><summary><code>IConfig</code> CreateConfig(<code>String</code> section, <code>String</code> comment)</summary><h3>Summary:</h3><p>creates a new IConfig.</p><h3>Parameter:</h3><p><ul><li><code>section</code> - section.</li><li><code>comment</code> - comment.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnReload()</summary><h3>Summary:</h3><p>called than IConfigSource reloaded.</p><hr /></details>
+<details><summary><code>void</code> OnSave()</summary><h3>Summary:</h3><p>called than IConfigSource saved.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IConfig` | CreateConfig(`String` section, `String` comment) | creates a new IConfig. | 
-| `void` | OnReload() | called than IConfigSource reloaded. | 
-| `void` | OnSave() | called than IConfigSource saved. | 
-
-
-## `ArgvParser`
+___
+# <code>ArgvParser</code>
 
 An argv parser.
 ```csharp
@@ -47,18 +41,14 @@ public static class Exomia.Configuration.Argv.ArgvParser
 
 ```
 
-Static Fields
+## Static Fields
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | ESCAPE_COMMENT | The escape comment. | 
+<details><summary><code>String</code> ESCAPE_COMMENT</summary><h3>Summary:</h3><p>The escape comment.</p><hr /></details>
 
+___
+## Static Methods
 
-Static Methods
+<details><summary><code>void</code> Merge(<code>ArgvConfigSource</code> source, <code>String[]</code> argv, <code>Int32</code> startIndex, <code>String</code> section, <code>String</code> comment = )</summary><h3>Summary:</h3><p>merge a command line with an existing ArgvConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>source</code> - source.</li><li><code>argv</code> - command line args.</li><li><code>startIndex</code> - start index.</li><li><code>section</code> - section.</li><li><code>comment</code> - (Optional) comment.</li></ul></p><hr /></details>
+<details><summary><code>ArgvConfigSource</code> Parse(<code>String[]</code> argv, <code>Int32</code> startIndex, <code>String</code> section, <code>String</code> comment = )</summary><h3>Summary:</h3><p>parse a command line to a ArgvConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>argv</code> - command line args.</li><li><code>startIndex</code> - start index.</li><li><code>section</code> - section.</li><li><code>comment</code> - (Optional) comment.</li></ul></p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | Merge(`ArgvConfigSource` source, `String[]` argv, `Int32` startIndex, `String` section, `String` comment = ) | merge a command line with an existing ArgvConfigSource. | 
-| `ArgvConfigSource` | Parse(`String[]` argv, `Int32` startIndex, `String` section, `String` comment = ) | parse a command line to a ArgvConfigSource. | 
-
-
+___

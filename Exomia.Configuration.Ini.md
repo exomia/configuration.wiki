@@ -1,4 +1,4 @@
-## `IniConfig`
+# <code>IniConfig</code>
 
 An initialise configuration. This class cannot be inherited.
 ```csharp
@@ -7,29 +7,23 @@ public class Exomia.Configuration.Ini.IniConfig
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | IniConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Ini.IniConfig](Exomia.Configuration.Ini#iniconfig) class. | 
+<details><summary><code>.ctor</code> .ctor(<code>IConfigSource</code> configSource, <code>String</code> name, <code>String</code> comment = )</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Configuration.Ini.IniConfig](Exomia.Configuration.Ini#iniconfig) class.</p><h3>Parameter:</h3><p><ul><li><code>configSource</code> - The configuration source.</li><li><code>name</code> - The name.</li><li><code>comment</code> - (Optional) The comment.</li></ul></p><hr /></details>
 
+___
+## Properties
 
-Properties
+<details><summary><code>String[]</code> Infos</summary><h3>Summary:</h3><p>Gets or sets the infos.</p><hr /></details>
+<details><summary><code>Dictionary<String, String[]></code> KeyInfos</summary><h3>Summary:</h3><p>Gets the key infos.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String[]` | Infos | Gets or sets the infos. | 
-| `Dictionary<String, String[]>` | KeyInfos | Gets the key infos. | 
+___
+## Methods
 
+<details><summary><code>void</code> AddKeyInternal(<code>String</code> key, <code>String</code> value, <code>String</code> comment, <code>String[]</code> infos = null)</summary><h3>Summary:</h3><p>Adds a key internal.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - The key.</li><li><code>value</code> - The value.</li><li><code>comment</code> - The comment.</li><li><code>infos</code> - (Optional) The infos.</li></ul></p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | AddKeyInternal(`String` key, `String` value, `String` comment, `String[]` infos = null) | Adds a key internal. | 
-
-
-## `IniConfigSource`
+___
+# <code>IniConfigSource</code>
 
 An initialise configuration source. This class cannot be inherited.
 ```csharp
@@ -38,30 +32,24 @@ public class Exomia.Configuration.Ini.IniConfigSource
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | IniConfigSource() |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
 
+___
+## Properties
 
-Properties
+<details><summary><code>String</code> SaveFileName</summary><h3>Summary:</h3><p>Gets or sets the filename of the save file.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | SaveFileName | Gets or sets the filename of the save file. | 
+___
+## Methods
 
+<details><summary><code>IConfig</code> CreateConfig(<code>String</code> section, <code>String</code> comment)</summary><h3>Summary:</h3><p>creates a new IConfig.</p><h3>Parameter:</h3><p><ul><li><code>section</code> - section.</li><li><code>comment</code> - comment.</li></ul></p><hr /></details>
+<details><summary><code>void</code> OnReload()</summary><h3>Summary:</h3><p>called than IConfigSource reloaded.</p><hr /></details>
+<details><summary><code>void</code> OnSave()</summary><h3>Summary:</h3><p>called than IConfigSource saved.</p><hr /></details>
 
-Methods
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IConfig` | CreateConfig(`String` section, `String` comment) | creates a new IConfig. | 
-| `void` | OnReload() | called than IConfigSource reloaded. | 
-| `void` | OnSave() | called than IConfigSource saved. | 
-
-
-## `IniParser`
+___
+# <code>IniParser</code>
 
 An init file parser.
 ```csharp
@@ -69,21 +57,17 @@ public static class Exomia.Configuration.Ini.IniParser
 
 ```
 
-Static Fields
+## Static Fields
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | ESCAPE_COMMENT | The escape comment. | 
+<details><summary><code>String</code> ESCAPE_COMMENT</summary><h3>Summary:</h3><p>The escape comment.</p><hr /></details>
 
+___
+## Static Methods
 
-Static Methods
+<details><summary><code>void</code> Merge(<code>String</code> fileName, <code>IniConfigSource</code> source)</summary><h3>Summary:</h3><p>merge a ini file with an existing IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>fileName</code> - fileName.</li><li><code>source</code> - source.</li></ul></p><hr /></details>
+<details><summary><code>void</code> Merge(<code>Stream</code> stream, <code>IniConfigSource</code> source)</summary><h3>Summary:</h3><p>merge a ini file stream with an existing IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>source</code> - source.</li></ul></p><hr /></details>
+<details><summary><code>IniConfigSource</code> Parse(<code>String</code> fileName)</summary><h3>Summary:</h3><p>parse a ini file to a IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>fileName</code> - fileName.</li></ul></p><hr /></details>
+<details><summary><code>IniConfigSource</code> Parse(<code>Stream</code> stream, <code>String</code> fileName = )</summary><h3>Summary:</h3><p>parse a ini file to a IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>fileName</code> - (Optional) fileName.</li></ul></p><hr /></details>
+<details><summary><code>IniConfigSource</code> Parse(<code>Stream</code> stream, <code>IniConfigSource</code> source = null, <code>String</code> fileName = )</summary><h3>Summary:</h3><p>parse a ini file to a IniConfigSource.</p><h3>Parameter:</h3><p><ul><li><code>stream</code> - stream.</li><li><code>source</code> - (Optional) source.</li><li><code>fileName</code> - (Optional) fileName.</li></ul></p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `void` | Merge(`String` fileName, `IniConfigSource` source) | merge a ini file with an existing IniConfigSource. | 
-| `void` | Merge(`Stream` stream, `IniConfigSource` source) | merge a ini file with an existing IniConfigSource. | 
-| `IniConfigSource` | Parse(`String` fileName) | parse a ini file to a IniConfigSource. | 
-| `IniConfigSource` | Parse(`Stream` stream, `String` fileName = ) | parse a ini file to a IniConfigSource. | 
-| `IniConfigSource` | Parse(`Stream` stream, `IniConfigSource` source = null, `String` fileName = ) | parse a ini file to a IniConfigSource. | 
-
-
+___
