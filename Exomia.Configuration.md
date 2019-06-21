@@ -7,6 +7,13 @@ public abstract class Exomia.Configuration.ConfigBase
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ConfigBase(`IConfigSource` configSource, `String` name, `String` comment = ) | ConfigBase constructor. | 
+
+
 Fields
 
 | Type | Name | Summary | 
@@ -65,6 +72,13 @@ public abstract class Exomia.Configuration.ConfigSourceBase
     : IConfigSource
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ConfigSourceBase() |  | 
+
 
 Fields
 

@@ -7,6 +7,13 @@ public class Exomia.Configuration.Argv.ArgvConfig
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ArgvConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Argv.ArgvConfig](Exomia.Configuration.Argv#argvconfig) class. | 
+
+
 ## `ArgvConfigSource`
 
 An argv configuration source. This class cannot be inherited.
@@ -15,6 +22,13 @@ public class Exomia.Configuration.Argv.ArgvConfigSource
     : ConfigSourceBase, IConfigSource
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ArgvConfigSource() |  | 
+
 
 Methods
 

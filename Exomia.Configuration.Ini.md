@@ -7,6 +7,13 @@ public class Exomia.Configuration.Ini.IniConfig
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | IniConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Ini.IniConfig](Exomia.Configuration.Ini#iniconfig) class. | 
+
+
 Properties
 
 | Type | Name | Summary | 
@@ -30,6 +37,13 @@ public class Exomia.Configuration.Ini.IniConfigSource
     : ConfigSourceBase, IConfigSource
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | IniConfigSource() |  | 
+
 
 Properties
 

@@ -7,6 +7,13 @@ public class Exomia.Configuration.Xml.XmlConfig
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | XmlConfig(`IConfigSource` configSource, `String` name, `String` comment = ) | Initializes a new instance of the [Exomia.Configuration.Xml.XmlConfig](Exomia.Configuration.Xml#xmlconfig) class. | 
+
+
 Properties
 
 | Type | Name | Summary | 
@@ -30,6 +37,13 @@ public class Exomia.Configuration.Xml.XmlConfigSource
     : ConfigSourceBase, IConfigSource
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | XmlConfigSource() |  | 
+
 
 Properties
 
