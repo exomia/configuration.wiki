@@ -46,7 +46,7 @@ ___
 <details><summary><code>Boolean</code> Remove(<code>String</code> key)</summary><h3>Summary:</h3><p>removes a given key from the config.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li></ul></p><hr /></details>
 <details><summary><code>void</code> Set(<code>String</code> key, <code>T</code> value, <code>String</code> comment = )</summary><h3>Summary:</h3><p>set a key - value pair in the config if a key already exists it will be overwritten.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li><li><code>value</code> - value.</li><li><code>comment</code> - (Optional) comment.</li></ul></p><hr /></details>
 <details><summary><code>void</code> SetExpanded(<code>String</code> key, <code>String</code> format, <code>String</code> comment, <code>String[]</code> keys)</summary><h3>Summary:</h3><p>set a key - value pair in the config if a key already exists it will be overwritten.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li><li><code>format</code> - format.</li><li><code>comment</code> - comment.</li><li><code>keys</code> - keys.</li></ul></p><hr /></details>
-&nbsp;&nbsp;&nbsp;&nbsp;<code>String</code> ToString()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>String</code> ToString()<br /></dl>
 <details><summary><code>Boolean</code> TryGet(<code>String</code> key, <code>T&</code> outValue)</summary><h3>Summary:</h3><p>try to get a value from the given key in the config if the key does not exists false will  be returned.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li><li><code>outValue</code> - [out] out value.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> TryGetExpanded(<code>String</code> key, <code>T&</code> outValue)</summary><h3>Summary:</h3><p>try to get a value from the given key in the config if the key does not exists false will  be returned.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li><li><code>outValue</code> - [out] out value.</li></ul></p><hr /></details>
 <details><summary><code>Boolean</code> TryRemove(<code>String</code> key)</summary><h3>Summary:</h3><p>tries to removes a given key from the config.</p><h3>Parameter:</h3><p><ul><li><code>key</code> - key.</li></ul></p><hr /></details>
@@ -65,7 +65,7 @@ public abstract class Exomia.Configuration.ConfigSourceBase
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ConfigSourceBase()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ConfigSourceBase()<br /></dl>
 
 ___
 ## Fields

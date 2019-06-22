@@ -34,7 +34,7 @@ public class Exomia.Configuration.Ini.IniConfigSource
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> IniConfigSource()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> IniConfigSource()<br /></dl>
 
 ___
 ## Properties

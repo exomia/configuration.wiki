@@ -34,7 +34,7 @@ public class Exomia.Configuration.Xml.XmlConfigSource
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> XmlConfigSource()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> XmlConfigSource()<br /></dl>
 
 ___
 ## Properties

@@ -23,7 +23,7 @@ public class Exomia.Configuration.Argv.ArgvConfigSource
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ArgvConfigSource()<br />
+<dl>&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> ArgvConfigSource()<br /></dl>
 
 ___
 ## Methods
